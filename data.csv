@@ -1,0 +1,7 @@
+M_range,a2_M,witness_A,lower_bound_certificate
+1-10,M,"[1..M]",brute force all A (verify_independent.py) / CEGAR (11,10)
+11-21,11,"[1..11] covers 21",CEGAR infeasible M=11 k=10
+22-26,12,"[1..11,14] covers 26",CEGAR infeasible M=22 k=11
+27-34,13,"[1..13] covers 34",CEGAR infeasible M=27 k=12
+35-39,14,"[1..14] covers 39",CEGAR infeasible M=35 k=13
+40-43,15,"[1..15] covers 43",CEGAR infeasible M=40 k=14
