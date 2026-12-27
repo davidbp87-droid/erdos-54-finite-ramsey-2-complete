@@ -1,7 +1,7 @@
 M_range,a2_M,witness_A,lower_bound_certificate
-1-10,M,"[1..M]",brute force all A (verify_independent.py) / CEGAR (11,10)
-11-21,11,"[1..11] covers 21",CEGAR infeasible M=11 k=10
-22-26,12,"[1..11,14] covers 26",CEGAR infeasible M=22 k=11
-27-34,13,"[1..13] covers 34",CEGAR infeasible M=27 k=12
-35-39,14,"[1..14] covers 39",CEGAR infeasible M=35 k=13
-40-43,15,"[1..15] covers 43",CEGAR infeasible M=40 k=14
+1-10,M,"[1..M]",brute force all A (verify_independent.py) / CEGAR (11,10) status 2
+11-21,11,"[1..11] covers 21",exhaustive supersets of [1..11] (22,11) maxcover 21 / CEGAR status 2
+22-26,12,"[1..11,14] covers 26",exhaustive (27,12) 16 candidates maxcover 26 / CEGAR status 2
+27-34,13,"[1..13] covers 34",exhaustive (35,13) 276 candidates maxcover 34
+35-41,14,"[1..13,16] covers 41",exhaustive (42,14) 4495 candidates maxcover 41
+42-47,15,"[1..12,14,17,18] covers 47",exhaustive (42,14) as above; nothing claimed for M>=48

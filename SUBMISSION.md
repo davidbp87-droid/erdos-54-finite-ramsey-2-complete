@@ -7,12 +7,17 @@
   David Balsa authorized this work and did not personally check the
   mathematics. Not peer reviewed.
 
-Exact finite thresholds a₂(M) (minimum size of a set A of distinct
-positive integers whose monochromatic subset sums cover [1,M] under
-every 2-colouring): a₂(M)=M for M≤10; 11 for 11≤M≤21; 12 for
-22≤M≤26; 13 for 27≤M≤34; 14 for 35≤M≤39; 15 for 40≤M≤43.
-Witnesses and CEGAR/HiGHS infeasibility certificates (solver-trusted,
-declared) are in the repository. #54 is already solved
+Corrected 2026-12-27 (EPAD review 2xydnu: REFUTED as first stated;
+cegar.py treated a solver time limit as infeasibility, now only HiGHS
+status 2 counts, timeout = UNKNOWN). Exact finite thresholds a₂(M)
+(minimum size of a set A of distinct positive integers whose
+monochromatic subset sums cover [1,M] under every 2-colouring):
+a₂(M)=M for M≤10; 11 for 11≤M≤21; 12 for 22≤M≤26; 13 for 27≤M≤34;
+14 for 35≤M≤41 (witness [1..13,16]); 15 for 42≤M≤47 (witness
+[1..12,14,17,18]). Lower bounds by complete exhaustive search over
+supersets of [1..11] (exhaustive_thresholds.c; 276 candidates for
+(35,13), 4495 for (42,14)), no solver trust; CEGAR retained as
+corroboration for the three smaller thresholds. #54 is already solved
 asymptotically by Conlon–Fox–Pham (2021); this is only the exact
 finite initial-interval shadow for sets, not sequences with
 repetitions.

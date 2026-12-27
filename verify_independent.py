@@ -31,4 +31,6 @@ assert cover([1,2,3,4])[0]==4          # colouring 0011 leaves 5 uncovered
 assert cover(list(range(1,11)))[0]==10 # size 10 interval does not cover 11
 assert cover([2,3,4])[0]==0            # no 1: 1 uncovered
 assert cover([*range(1,12),14])[0]==26
+assert cover([*range(1,14),16])[0]==41        # corrected witness, a2(40)=a2(41)=14
+assert cover([*range(1,13),14,17,18])[0]==47  # 15-element witness to 47
 print("VERIFY PASS")
